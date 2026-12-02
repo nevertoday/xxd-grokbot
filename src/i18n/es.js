@@ -3,6 +3,7 @@
 // 这些语言只有首页和新手入门三课；完整教程、How-to、Wiki、常见问题链到英文版，所以导航里写明「英文」。
 export default {
   ui: {
+    progress: { done: "Hecho", resume: "Sigue donde lo dejaste: {title}", next: "A continuación: {title}", reset: "Borrar mi progreso", resetSure: "Haz clic otra vez para borrarlo", resetDone: "Progreso borrado." },
     brand: "Grok Bot para principiantes",
     desc: "Una guía no oficial de Grok Bot, desde tu primer bot hasta bots que trabajan solos, con palabras sencillas.",
     skip: "Ir al contenido",

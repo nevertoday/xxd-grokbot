@@ -4,6 +4,8 @@
 // 首页文字和 views/Home.astro 的 EN 一样（完整教程按钮多写了「English」）。
 export default {
   ui: {
+    // 学习进度：侧栏的「做完了」、首页按钮「接着上次」、清掉记录
+    progress: { done: "Done", resume: "Pick up where you left off: {title}", next: "Up next: {title}", reset: "Clear my progress", resetSure: "Click again to clear it", resetDone: "Progress cleared." },
     brand: "Grok Bot for beginners",
     desc: "An unofficial guide to Grok Bot: from your first bot to bots that run on their own, in plain words.",
     skip: "Skip to content",
